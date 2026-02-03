@@ -1,0 +1,7 @@
+ID,employeeId,mail,destination,startDate,endDate,purpose,estimatedCost,status,createdAt
+550e8400-e29b-41d4-a716-446655440000,E101,pranav080704@gmail.com,New York,2026-03-01,2026-03-05,Client meeting,1200.00,Submitted,2026-02-03T10:30:00Z
+6fa459ea-ee8a-3ca4-894e-db77e160355e,E102,alugubellipranavreddy@gmail.com,London,2026-04-10,2026-04-15,Conference,2500.50,Submitted,2026-02-03T10:31:00Z
+9b2d3f4c-7a6e-4f2a-9d3a-2f6e9c8b1234,E101,pranav080704@gmail.com,Singapore,2026-05-20,2026-05-25,Training program,1800.75,Submitted,2026-02-03T10:32:00Z
+123e4567-e89b-12d3-a456-426614174000,E101,pranav080704@gmail.com,Berlin,2026-06-01,2026-06-07,Project kickoff,2200.00,Submitted,2026-02-03T10:33:00Z
+f47ac10b-58cc-4372-a567-0e02b2c3d479,E102,alugubellipranavreddy@gmail.com,Sydney,2026-07-15,2026-07-22,Partnership meeting,3000.25,Submitted,2026-02-03T10:34:00Z
+c9bf9e57-1685-4c89-bafb-ff5af830be8a,E102,alugubellipranavreddy@gmail.com,Tokyo,2026-08-05,2026-08-10,Market research,1950.00,Submitted,2026-02-03T10:35:00Z
