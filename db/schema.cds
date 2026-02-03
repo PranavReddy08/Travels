@@ -2,7 +2,7 @@ namespace travel;
 
 entity EmployeeTravelRequests {
   key ID          : UUID;
-  mail:String;
+  mail            :String;
   employeeId      : String;
   destination     : String;
   startDate       : Date;

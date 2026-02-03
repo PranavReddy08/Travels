@@ -5,7 +5,7 @@ service TravelRequest {
   @(requires:'authenticated-user')
   @restrict:[
     { grant:['READ','UPDATE','DELETE'], to:'Manager' },
-    { grant:'*', to:'Employee', where: 'mail = $user.id' }
+    { grant:['CREATE','READ','UPDATE','DELETE'], to:'Employee', where: 'mail = $user.email' }
   ]
   entity EmployeeTravelRequests as projection on travel.EmployeeTravelRequests {
     ID, employeeId, mail, destination, startDate, endDate, purpose, estimatedCost, status, createdAt
